@@ -72,7 +72,3 @@ WebDev-L1-LandingPage/
 **Level:** Level 1
 
 **Task:** Responsive Landing Page
-
----
-
-Made with HTML5 and CSS3.

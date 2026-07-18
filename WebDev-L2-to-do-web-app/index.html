@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | Professional To-Do App</title>
+
+    <meta name="description"
+        content="Modern To-Do Web Application built using HTML, CSS and JavaScript.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="container">
+
+            <h1>TaskFlow</h1>
+
+            <p>
+                Organize your work efficiently.
+            </p>
+
+        </div>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="container">
+
+        <!-- Input -->
+
+        <section class="task-box">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task...">
+
+            <button id="addTask">
+
+                Add Task
+
+            </button>
+
+        </section>
+
+        <!-- Dashboard -->
+
+        <section class="dashboard">
+
+            <div class="card">
+
+                <h3>
+
+                    Pending
+
+                </h3>
+
+                <span id="pendingCount">
+
+                    0
+
+                </span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>
+
+                    Completed
+
+                </h3>
+
+                <span id="completedCount">
+
+                    0
+
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- Pending Tasks -->
+
+        <section class="tasks">
+
+            <h2>
+
+                Pending Tasks
+
+            </h2>
+
+            <ul id="pendingList">
+
+            </ul>
+
+            <div id="pendingEmpty" class="empty">
+
+                No pending tasks.
+
+            </div>
+
+        </section>
+
+        <!-- Completed -->
+
+        <section class="tasks">
+
+            <h2>
+
+                Completed Tasks
+
+            </h2>
+
+            <ul id="completedList">
+
+            </ul>
+
+            <div id="completedEmpty" class="empty">
+
+                No completed tasks.
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            Designed & Developed by
+            <strong>Palak Meshram</strong>
+
+        </p>
+
+        <p>
+
+            Oasis Infobyte Internship • Level 2 • Task 3
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

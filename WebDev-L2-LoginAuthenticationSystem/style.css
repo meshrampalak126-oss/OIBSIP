@@ -1,0 +1,458 @@
+/* ==========================================
+   TaskAuth - Login Authentication System
+   Author : Palak Meshram
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+/* =============================
+   LOGIN & REGISTER
+============================= */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:40px auto;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+/* Left Panel */
+
+.left-panel{
+
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+
+    color:#fff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px;
+
+    text-align:center;
+
+}
+
+.left-panel h1{
+
+    font-size:3rem;
+
+    margin-bottom:15px;
+
+}
+
+.left-panel p{
+
+    font-size:1.1rem;
+
+    margin-bottom:30px;
+
+}
+
+.left-panel img{
+
+    width:85%;
+
+    max-width:380px;
+
+}
+
+/* Right Panel */
+
+.right-panel{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px;
+
+}
+
+.form-box{
+
+    width:100%;
+
+    max-width:420px;
+
+}
+
+.form-box h2{
+
+    color:#1565c0;
+
+    margin-bottom:10px;
+
+}
+
+.form-box p{
+
+    color:#777;
+
+    margin-bottom:25px;
+
+}
+
+/* =============================
+   INPUTS
+============================= */
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:1rem;
+
+    transition:.3s;
+
+}
+
+.input-group input:focus{
+
+    border-color:#1565c0;
+
+    outline:none;
+
+    box-shadow:0 0 8px rgba(21,101,192,.3);
+
+}
+
+/* Button */
+
+button{
+
+    width:100%;
+
+    border:none;
+
+    padding:15px;
+
+    background:#1565c0;
+
+    color:#fff;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#0d47a1;
+
+}
+
+/* Bottom Link */
+
+.bottom-text{
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
+
+.bottom-text a{
+
+    color:#1565c0;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.bottom-text a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* =============================
+   DASHBOARD
+============================= */
+
+.navbar{
+
+    background:#1565c0;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+}
+
+.logo{
+
+    font-size:1.5rem;
+
+    font-weight:bold;
+
+}
+
+.navbar button{
+
+    width:auto;
+
+    padding:10px 25px;
+
+    background:#fff;
+
+    color:#1565c0;
+
+}
+
+.navbar button:hover{
+
+    background:#f4f4f4;
+
+}
+
+.dashboard-container{
+
+    width:90%;
+
+    max-width:1100px;
+
+    margin:40px auto;
+
+}
+
+.welcome-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.welcome-card h1{
+
+    color:#1565c0;
+
+    margin-bottom:10px;
+
+}
+
+.profile-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.profile-card h2{
+
+    color:#1565c0;
+
+    margin-bottom:25px;
+
+}
+
+.info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:18px;
+
+    padding-bottom:12px;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.active{
+
+    color:green;
+
+    font-weight:bold;
+
+}
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.stat-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-card h3{
+
+    color:#1565c0;
+
+    margin-bottom:12px;
+
+}
+
+/* =============================
+   FOOTER
+============================= */
+
+footer{
+
+    text-align:center;
+
+    color:#fff;
+
+    padding:30px;
+
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+
+@media(max-width:900px){
+
+    .container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .left-panel{
+
+        padding:40px 20px;
+
+    }
+
+    .left-panel img{
+
+        width:60%;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .info{
+
+        flex-direction:column;
+
+        gap:6px;
+
+    }
+
+    .welcome-card h1{
+
+        font-size:1.7rem;
+
+    }
+
+}
+

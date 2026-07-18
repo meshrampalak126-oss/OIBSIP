@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskAuth | Register</title>
+
+    <meta name="description"
+        content="Create your TaskAuth account">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Left Panel -->
+
+        <div class="left-panel">
+
+            <h1>TaskAuth</h1>
+
+            <p>
+
+                Create your secure account
+
+            </p>
+
+            <img src="images\login-bg.png"
+                alt="Register Illustration">
+
+        </div>
+
+        <!-- Right Panel -->
+
+        <div class="right-panel">
+
+            <div class="form-box">
+
+                <h2>
+
+                    Create Account
+
+                </h2>
+
+                <p>
+
+                    Register to get started
+
+                </p>
+
+                <form id="registerForm">
+
+                    <div class="input-group">
+
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create a password"
+                            minlength="6"
+                            required>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Confirm Password</label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm password"
+                            required>
+
+                    </div>
+
+                    <button type="submit">
+
+                        Register
+
+                    </button>
+
+                </form>
+
+                <p class="bottom-text">
+
+                    Already have an account?
+
+                    <a href="index.html">
+
+                        Login Here
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="auth.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,361 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+
+    --primary:#4F46E5;
+    --secondary:#7C3AED;
+    --success:#10B981;
+    --danger:#EF4444;
+
+    --glass:rgba(255,255,255,.08);
+    --glass-border:rgba(255,255,255,.15);
+
+    --white:#ffffff;
+    --text:#F8FAFC;
+    --light:#CBD5E1;
+
+    --shadow:0 25px 45px rgba(0,0,0,.35);
+
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+    linear-gradient(135deg,#0F172A,#1E293B,#111827);
+
+}
+
+/* Animated Background */
+
+.background{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+}
+
+.background::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+    height:350px;
+
+    background:#4F46E5;
+
+    filter:blur(130px);
+
+    top:-100px;
+    left:-100px;
+
+    opacity:.65;
+
+}
+
+.background::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:320px;
+    height:320px;
+
+    background:#7C3AED;
+
+    filter:blur(140px);
+
+    right:-80px;
+    bottom:-80px;
+
+    opacity:.55;
+
+}
+
+/* ===========================
+   CALCULATOR
+=========================== */
+
+.calculator{
+
+    width:390px;
+
+    padding:28px;
+
+    border-radius:28px;
+
+    background:var(--glass);
+
+    border:1px solid var(--glass-border);
+
+    backdrop-filter:blur(22px);
+
+    box-shadow:var(--shadow);
+
+    animation:fadeIn .9s ease;
+
+    position:relative;
+    z-index:5;
+
+}
+
+/* ===========================
+   DISPLAY
+=========================== */
+
+.display{
+
+    background:rgba(255,255,255,.05);
+
+    border-radius:20px;
+
+    padding:22px;
+
+    margin-bottom:25px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.history{
+
+    color:#94A3B8;
+
+    text-align:right;
+
+    min-height:24px;
+
+    font-size:.95rem;
+
+    margin-bottom:8px;
+
+    overflow:hidden;
+
+}
+
+#display{
+
+    width:100%;
+
+    border:none;
+
+    background:transparent;
+
+    color:white;
+
+    text-align:right;
+
+    font-size:2.8rem;
+
+    font-weight:600;
+
+    outline:none;
+
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.buttons{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:16px;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+
+    height:72px;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:18px;
+
+    color:white;
+
+    font-size:1.2rem;
+
+    font-weight:600;
+
+    transition:.25s;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.06);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-4px);
+
+    background:rgba(255,255,255,.18);
+
+    box-shadow:0 12px 22px rgba(0,0,0,.25);
+
+}
+
+.btn:active{
+
+    transform:scale(.95);
+
+}
+
+/* ===========================
+   NUMBER
+=========================== */
+
+.number{
+
+    color:#F8FAFC;
+
+}
+
+/* ===========================
+   OPERATOR
+=========================== */
+
+.operator{
+
+    background:linear-gradient(135deg,#4F46E5,#7C3AED);
+
+}
+
+.operator:hover{
+
+    background:linear-gradient(135deg,#5B52F7,#8B5CF6);
+
+}
+
+/* ===========================
+   FUNCTIONS
+=========================== */
+
+.function{
+
+    background:#334155;
+
+}
+
+.function:hover{
+
+    background:#475569;
+
+}
+
+/* ===========================
+   EQUAL BUTTON
+=========================== */
+
+.equal{
+
+    background:linear-gradient(135deg,#10B981,#14B8A6);
+
+    font-size:1.5rem;
+
+}
+
+.equal:hover{
+
+    background:linear-gradient(135deg,#0EA371,#13C6AE);
+
+}
+
+/* ===========================
+   ZERO BUTTON
+=========================== */
+
+.zero{
+
+    grid-column:span 2;
+
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:480px){
+
+.calculator{
+
+    width:95%;
+    padding:20px;
+
+}
+
+.btn{
+
+    height:65px;
+    font-size:1.1rem;
+
+}
+
+#display{
+
+    font-size:2.2rem;
+
+}
+
+}
